@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #071124;
+  --card: #0b1220;
+  --muted: #9aa4b2;
+  --accent: #6ee7b7;
+}
+
+body{@apply bg-gradient-to-b from-[#0f1724] to-[#071124] text-slate-100;}
